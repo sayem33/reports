@@ -1,0 +1,139 @@
+================================================================================
+APUOPE-RE TEST RESULTS - STATISTICS REPORT
+================================================================================
+Generated: 2025-11-25 10:44:06
+
+📊 OVERALL SUMMARY
+────────────────────────────────────────────────────────────────────────────────
+Total Tests:          90
+✅ Succeeded:         90 (100.0%)
+❌ Failed:            0 (0.0%)
+
+⏱️  LATENCY STATISTICS
+────────────────────────────────────────────────────────────────────────────────
+Total Time:           477.75 seconds
+Average:              5.31 seconds/test
+Min:                  2.24s
+Median (p50):         5.27s
+95th percentile:      7.87s
+99th percentile:      10.96s
+Max:                  10.96s
+
+📋 STATISTICS BY TASK TYPE
+────────────────────────────────────────────────────────────────────────────────
+
+QA_APPLICATION
+  Total Tests:        10
+  Success Rate:       10/10 (100.0%)
+  Failed:             0
+  Avg Latency:        4.22s
+  Latency Range:      2.91s - 7.87s
+  Median Latency:     3.54s
+  LLM Score (avg):    7.83/10
+  LLM Score Range:    6.5 - 8.8
+  Word F1 (avg):      0.084
+
+QA_CONCEPTUAL
+  Total Tests:        20
+  Success Rate:       20/20 (100.0%)
+  Failed:             0
+  Avg Latency:        5.19s
+  Latency Range:      3.16s - 8.17s
+  Median Latency:     5.28s
+  LLM Score (avg):    8.61/10
+  LLM Score Range:    5.8 - 9.8
+  Word F1 (avg):      0.087
+
+QUIZ_GENERATION
+  Total Tests:        40
+  Success Rate:       40/40 (100.0%)
+  Failed:             0
+  Avg Latency:        6.14s
+  Latency Range:      4.22s - 10.96s
+  Median Latency:     6.15s
+  LLM Score (avg):    5.76/10
+  LLM Score Range:    4.5 - 6.5
+  Word F1 (avg):      0.092
+
+SUMMARIZATION
+  Total Tests:        20
+  Success Rate:       20/20 (100.0%)
+  Failed:             0
+  Avg Latency:        4.31s
+  Latency Range:      2.24s - 9.28s
+  Median Latency:     4.54s
+  LLM Score (avg):    5.31/10
+  LLM Score Range:    2.5 - 9.5
+  Word F1 (avg):      0.086
+
+📄 STATISTICS BY MATERIAL/SLIDE
+────────────────────────────────────────────────────────────────────────────────
+
+slide_01
+  Tests:              9
+  Success:            9/9 (100.0%)
+  Failed:             0
+  Avg Latency:        6.30s
+
+slide_02
+  Tests:              9
+  Success:            9/9 (100.0%)
+  Failed:             0
+  Avg Latency:        5.94s
+
+slide_03
+  Tests:              9
+  Success:            9/9 (100.0%)
+  Failed:             0
+  Avg Latency:        4.73s
+
+slide_04
+  Tests:              9
+  Success:            9/9 (100.0%)
+  Failed:             0
+  Avg Latency:        4.78s
+
+slide_05
+  Tests:              9
+  Success:            9/9 (100.0%)
+  Failed:             0
+  Avg Latency:        5.55s
+
+slide_06
+  Tests:              9
+  Success:            9/9 (100.0%)
+  Failed:             0
+  Avg Latency:        5.08s
+
+slide_07
+  Tests:              9
+  Success:            9/9 (100.0%)
+  Failed:             0
+  Avg Latency:        5.12s
+
+slide_08
+  Tests:              9
+  Success:            9/9 (100.0%)
+  Failed:             0
+  Avg Latency:        5.41s
+
+slide_09
+  Tests:              9
+  Success:            9/9 (100.0%)
+  Failed:             0
+  Avg Latency:        5.01s
+
+slide_10
+  Tests:              9
+  Success:            9/9 (100.0%)
+  Failed:             0
+  Avg Latency:        5.17s
+
+📊 TASK TYPE DISTRIBUTION
+────────────────────────────────────────────────────────────────────────────────
+quiz_generation      [ 40] ██████████████████████ 44.4%
+summarization        [ 20] ███████████ 22.2%
+qa_conceptual        [ 20] ███████████ 22.2%
+qa_application       [ 10] █████ 11.1%
+
+================================================================================
